@@ -1,0 +1,14 @@
+{
+  "name": "ts-weather-lib-1275",
+  "version": "0.1.4",
+  "description": "TypeScript weather utility library",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.3"
+  }
+}
